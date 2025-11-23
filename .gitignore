@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Models and weights (too large for git)
+*.weights
+*.pth
+*.pt
+*.h5
+*.ckpt
+*.pkl
+
+# Data files
+*.mp4
+*.avi
+*.mov
+*.csv
+*.json
+*.pkl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+/tmp/
+
+# Cache
+.cache/
+*.cache
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+.venv
+
+# Large model files
+WeightsTracknet/
+Yolov3/*.weights
+dnn_model/*.weights
+*.weights
+
+# Output videos
+VideoOutput/
+*.mp4
+*.avi
+
+# Test outputs
+/tmp/
+*.log
+

@@ -1,0 +1,85 @@
+========================================
+IPHONE CAMERA SETUP GUIDE
+========================================
+
+✅ YES! You can use iPhone camera and it WILL work!
+
+SETUP STEPS:
+-----------
+
+1. CONNECT iPhone to Mac:
+   - Use USB cable
+   - iPhone should show "Trust This Computer" - tap Trust
+
+2. ENABLE on iPhone:
+   - Settings > Face ID & Passcode
+   - Scroll down to "Allow Accessories When Locked"
+   - Turn it ON
+
+3. ENABLE on Mac:
+   - System Settings > Privacy & Security > Camera
+   - Make sure "Allow Continuity Camera" is enabled
+   - Make sure Terminal/Python has camera access
+
+4. TEST Connection:
+   cd repos
+   python3 find_camera.py
+
+   This will show all available cameras including iPhone.
+
+HOW IT WORKS:
+------------
+- iPhone appears as a camera device (usually index 1, 2, or 3)
+- Scripts automatically detect and use iPhone camera
+- Works exactly like webcam - same code, just different index!
+
+QUICK TEST:
+----------
+cd repos
+./use_iphone_camera.sh
+
+This will:
+1. Find your iPhone camera
+2. Show which index to use
+3. Set it up automatically
+
+MANUAL SETUP:
+------------
+If auto-detection doesn't work:
+
+1. Find camera index:
+   python3 find_camera.py
+
+2. Edit script and change:
+   cv2.VideoCapture(0)  ->  cv2.VideoCapture(1)  # Use iPhone index
+
+3. Or use command line:
+   python3 ball_tracking_iphone.py --camera 1
+
+REPOSITORIES WITH iPhone SUPPORT:
+---------------------------------
+✅ 01-color-ball-tracking (ball_tracking_iphone.py)
+✅ 02-ball-tracking-graph (can be modified)
+✅ 10-ball-tracking-velocity (BallTracker_webcam.py)
+✅ All other repos can be modified similarly
+
+TROUBLESHOOTING:
+---------------
+❌ "No camera found"
+   - Check USB connection
+   - Enable "Allow Accessories When Locked" on iPhone
+   - Restart Terminal
+
+❌ "Camera permission denied"
+   - System Settings > Privacy & Security > Camera
+   - Enable for Terminal
+
+❌ "iPhone not showing up"
+   - Disconnect and reconnect USB
+   - Try different USB port
+   - Check iPhone is unlocked
+
+✅ IT WILL STILL RUN - iPhone camera works exactly like webcam!
+
+========================================
+

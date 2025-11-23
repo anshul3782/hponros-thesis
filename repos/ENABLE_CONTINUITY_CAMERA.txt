@@ -1,0 +1,57 @@
+========================================
+HOW TO ENABLE CONTINUITY CAMERA
+========================================
+
+📍 YOU'RE IN THE RIGHT PLACE!
+-----------------------------
+You're already in: System Settings > Privacy & Security > Camera
+
+NEXT STEPS:
+-----------
+
+Step 1: Scroll Down
+--------------------
+In the Camera settings window:
+- Scroll DOWN past the app list (Brave, Cursor, Chrome, etc.)
+- Look for a toggle that says "Allow Continuity Camera"
+- Turn it ON (blue toggle)
+
+Step 2: If Not There, Check Separate Camera Section
+---------------------------------------------------
+1. Go back to System Settings main menu
+2. Look for "Camera" as a separate section (not under Privacy)
+3. Click on it
+4. Find "Allow Continuity Camera" toggle
+5. Turn it ON
+
+Step 3: Enable on iPhone
+------------------------
+1. On iPhone: Settings > Face ID & Passcode
+2. Scroll down to "Allow Accessories When Locked"
+3. Turn it ON (green toggle)
+
+Step 4: Connect iPhone
+----------------------
+1. Connect iPhone to Mac via USB cable
+2. iPhone should show "Trust This Computer" - tap Trust
+3. Keep iPhone unlocked initially
+
+Step 5: Test It
+---------------
+cd repos
+python3 find_camera.py
+
+You should see iPhone camera listed!
+
+💡 TIP:
+-------
+If "Allow Continuity Camera" doesn't appear:
+- Make sure iPhone is connected via USB
+- Make sure iPhone is unlocked
+- Restart System Settings
+- Try disconnecting and reconnecting iPhone
+
+✅ Once enabled, all scripts will automatically use iPhone camera!
+
+========================================
+

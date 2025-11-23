@@ -1,0 +1,43 @@
+========================================
+QUICK START GUIDE
+========================================
+
+✅ ALL MODELS DOWNLOADED
+✅ README FILES DELETED
+✅ SPEED CALCULATION ADDED
+
+IPHONE CAMERA SETUP:
+-------------------
+1. Connect iPhone to Mac via USB
+2. Enable Continuity Camera in System Settings
+3. Use camera index 1, 2, or 3 in scripts
+4. Test: python3 -c "import cv2; cap = cv2.VideoCapture(1); print('OK' if cap.isOpened() else 'FAIL'); cap.release()"
+
+BALL SPEED CALCULATION:
+----------------------
+Repository 02 now has speed calculation!
+  cd repos/02-ball-tracking-graph
+  python3 ball_tracking_with_speed.py
+
+Shows speed in mph in real-time!
+
+WORKING REPOSITORIES:
+--------------------
+01-color-ball-tracking        ✅ Ready
+02-ball-tracking-graph        ✅ Ready (with speed!)
+03-yolo-kcf-tracking          ✅ Ready (weights downloaded)
+07-object-tracking            ✅ Ready (weights downloaded)
+05-mmpose-advanced            ✅ Ready (auto-downloads models)
+
+LAUNCH ANY REPO:
+---------------
+cd repos/01-color-ball-tracking  # (or any number)
+./LAUNCH.sh
+
+TEST ALL:
+---------
+cd repos
+./TEST_ALL_VERBOSE.sh
+
+========================================
+

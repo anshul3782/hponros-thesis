@@ -1,0 +1,46 @@
+========================================
+HOW TO FIND CONTINUITY CAMERA SETTINGS
+========================================
+
+📍 WHERE TO FIND IT:
+--------------------
+
+Option 1: Privacy & Security > Camera
+--------------------------------------
+1. You're already in "Privacy & Security" (I can see your window!)
+2. Scroll DOWN in that list
+3. Look for "Camera" - it should be below "Reminders"
+4. Click on "Camera"
+5. Look for "Allow Continuity Camera" toggle
+6. Make sure it's ON
+
+Option 2: Direct Camera Settings
+---------------------------------
+1. Close Privacy & Security window
+2. In System Settings, search for "Camera" in the search bar
+3. Or go to: System Settings > Camera (it's a separate section)
+4. Look for "Allow Continuity Camera" toggle
+5. Turn it ON
+
+Option 3: Quick Search
+----------------------
+1. Press Cmd+Space (Spotlight search)
+2. Type: "Continuity Camera"
+3. It should show the settings option
+
+📱 ALSO CHECK ON IPHONE:
+------------------------
+1. iPhone: Settings > Face ID & Passcode
+2. Scroll down to "Allow Accessories When Locked"
+3. Make sure it's ON (green toggle)
+
+✅ QUICK TEST:
+-------------
+After enabling, test with:
+  cd repos
+  python3 find_camera.py
+
+You should see your iPhone camera listed!
+
+========================================
+

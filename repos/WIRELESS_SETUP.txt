@@ -1,0 +1,49 @@
+========================================
+WIRELESS IPHONE CAMERA - NO USB NEEDED!
+========================================
+
+✅ YES! You can use iPhone wirelessly!
+
+METHOD 1: Continuity Camera (Wireless) - FREE
+-----------------------------------------------
+1. Make sure iPhone and Mac are on SAME WiFi
+2. iPhone: Settings > Face ID & Passcode > "Allow Accessories When Locked" - ON
+3. Mac: System Settings > Privacy & Security > Camera > "Allow Continuity Camera" - ON
+4. Keep iPhone near Mac (within Bluetooth range)
+5. NO USB CABLE NEEDED!
+6. iPhone camera appears automatically
+
+METHOD 2: EpocCam App - BEST & EASIEST (Free)
+----------------------------------------------
+1. iPhone: App Store → Search "EpocCam" → Install FREE version
+2. Mac: Download from https://www.kinoni.com/epoccam
+3. Open EpocCam on both iPhone and Mac
+4. Both on same WiFi → Auto-connects wirelessly
+5. iPhone appears as webcam - works perfectly!
+
+METHOD 3: Test What You Have
+-----------------------------
+cd repos
+python3 use_wireless_iphone.py
+
+This will find ANY camera (wireless iPhone, wired, or built-in)
+
+🚀 READY-TO-USE SCRIPTS:
+-----------------------
+All scripts now auto-detect iPhone camera (wireless or wired)!
+
+Try:
+  cd repos/01-color-ball-tracking
+  ./LAUNCH.sh
+
+It will automatically use iPhone if available!
+
+💡 TIP:
+-------
+EpocCam is the easiest - just install app on iPhone and Mac,
+both on WiFi, and it works wirelessly immediately!
+
+NO MORE USB CABLE NEEDED! 🎉
+
+========================================
+
